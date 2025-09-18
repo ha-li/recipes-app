@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Baked Salmon",
+    "ingredients" : [
+      {"name": "Salmon", "amount": 1, "measurement": "lb"},
+      {"name": "Pine Nuts", "amount": 1, "measurement": "cup"},
+      {"name": "Butter Lettuce", "amount": 1, "measurement": "cups"},
+      {"name": "Yellow Squash", "amount": 1, "measurement": "med"}
+    ]
+  }
+]

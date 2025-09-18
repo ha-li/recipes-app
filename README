@@ -1,0 +1,4 @@
+To set up
+
+- npm init -y
+- npm install react react-dom server
